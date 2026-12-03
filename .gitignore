@@ -1,0 +1,16 @@
+# large inputs and generated outputs
+*.tif
+*.tif.ovr
+*.tif.aux.xml
+*.tfw
+*.h5
+*.npz
+ATL06/
+accuracy_work/
+accuracy_results*/
+*.xlsx
+atl06_points_dH.csv
+fig_*.png
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

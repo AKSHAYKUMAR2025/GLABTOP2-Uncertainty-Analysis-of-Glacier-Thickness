@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+h5py
+rasterio
+pyproj
+geopandas
+shapely
+matplotlib
+openpyxl
+earthaccess
